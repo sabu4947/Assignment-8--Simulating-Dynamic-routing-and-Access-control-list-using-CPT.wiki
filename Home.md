@@ -5,3 +5,13 @@
 
 ![1](https://github.com/sabu4947/Assignment-8--Simulating-Dynamic-routing-and-Access-control-list-using-CPT/assets/54542719/2c46f4c1-8926-469c-a679-1f931c8e505e)
 
+
+**2.Use ACL to Block the traffic from one whole network (A) to an individual host (B1) in the other network(B). Except for the individual host(B1), other hosts (B2) from that network(B) should receive the traffic from the same source network(A).**
+
+![4](https://github.com/sabu4947/Assignment-8--Simulating-Dynamic-routing-and-Access-control-list-using-CPT/assets/54542719/77adf818-86c9-4fa9-8b8a-e8406b75d926)
+
+![5](https://github.com/sabu4947/Assignment-8--Simulating-Dynamic-routing-and-Access-control-list-using-CPT/assets/54542719/617c0089-031a-42e9-9594-57b8888e7694)
+
+![6](https://github.com/sabu4947/Assignment-8--Simulating-Dynamic-routing-and-Access-control-list-using-CPT/assets/54542719/472d7b34-db0c-4058-96e4-29821d8fe869)
+
+
