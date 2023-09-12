@@ -24,6 +24,9 @@
 ![9](https://github.com/sabu4947/Assignment-8--Simulating-Dynamic-routing-and-Access-control-list-using-CPT/assets/54542719/fc19a559-7e69-4b20-b271-55211c72008e)
 
 
+**4.Create an ACL rule to block any one network from accessing only the telnet protocol of that router. But all other devices from other networks should be able to take telnet after this rule.**
+
+
 
 
 
