@@ -17,4 +17,12 @@
 ![7](https://github.com/sabu4947/Assignment-8--Simulating-Dynamic-routing-and-Access-control-list-using-CPT/assets/54542719/4d86d4cb-03ce-4b9e-9bc0-5139dd63c811)
 
 
+**3.Configure telnet connection on any one of the routers. After this configuration, all systems should be able to take telnet of that router.**
+
+![8](https://github.com/sabu4947/Assignment-8--Simulating-Dynamic-routing-and-Access-control-list-using-CPT/assets/54542719/e70c849a-f793-4c87-931d-c66f86d081f5)
+
+![9](https://github.com/sabu4947/Assignment-8--Simulating-Dynamic-routing-and-Access-control-list-using-CPT/assets/54542719/fc19a559-7e69-4b20-b271-55211c72008e)
+
+
+
 
