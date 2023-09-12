@@ -14,4 +14,7 @@
 
 ![6](https://github.com/sabu4947/Assignment-8--Simulating-Dynamic-routing-and-Access-control-list-using-CPT/assets/54542719/472d7b34-db0c-4058-96e4-29821d8fe869)
 
+![7](https://github.com/sabu4947/Assignment-8--Simulating-Dynamic-routing-and-Access-control-list-using-CPT/assets/54542719/4d86d4cb-03ce-4b9e-9bc0-5139dd63c811)
+
+
 
